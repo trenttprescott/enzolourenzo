@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ENZOLOURENZO · Services & Rates — Beats, Studio, Shows | Bulawayo</title>
+  <meta name="description" content="ENZOLOURENZO producer services from Bulawayo. Beats for sale, custom beats, studio sessions, mixing & mastering, features, shows. Artist, producer, composer & beatmaker. Started music in high school." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Boldonse&family=Inter+Tight:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <style>
+  @keyframes enzoFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+  @keyframes enzoPulse{0%{box-shadow:0 0 0 0 rgba(212,255,61,.65)}70%{box-shadow:0 0 0 18px rgba(212,255,61,0)}100%{box-shadow:0 0 0 0 rgba(212,255,61,0)}}
+  @keyframes enzoMarquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+  @keyframes enzoShine{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+  @keyframes enzoDot{0%,100%{transform:scale(1)}50%{transform:scale(1.7)}}
+  @keyframes enzoSpin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+  @keyframes enzoEq{0%,100%{transform:scaleY(.3)}50%{transform:scaleY(1)}}
+  @keyframes enzoGlow{0%,100%{text-shadow:0 0 20px rgba(212,255,61,.2)}50%{text-shadow:0 0 40px rgba(212,255,61,.6)}}
+  @keyframes enzoBeat{0%,100%{transform:scale(1)}25%{transform:scale(1.15)}50%{transform:scale(1)}75%{transform:scale(1.08)}}
+  .hero-media{animation:enzoFloat 5s ease-in-out infinite;border:2px solid rgba(212,255,61,.35)}
+  .hero-headline{animation:enzoGlow 3.5s ease-in-out infinite}
+  .hero-headline .lime{background:linear-gradient(90deg,#D4FF3D,#fff,#D4FF3D);background-size:200% auto;-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;animation:enzoShine 3s linear infinite}
+  .eyebrow .dot{animation:enzoDot 1.2s infinite}
+  .btn--primary{animation:enzoPulse 2s infinite}
+  .btn{transition:all .3s ease!important}.btn:hover{transform:translateY(-2px) scale(1.02)!important}
+  .marquee{overflow:hidden;background:#D4FF3D;color:#000;padding:14px 0;font-weight:800;text-transform:uppercase;transform:rotate(-1deg);margin:20px 0 0}
+  .marquee-track{display:flex;width:max-content;animation:enzoMarquee 18s linear infinite}
+  .marquee-track span{white-space:nowrap;padding:0 18px;font-size:18px;font-family:'Boldonse',sans-serif}
+  .tier-card{transition:transform .4s ease,box-shadow .4s ease!important}
+  .tier-card:hover{transform:translateY(-8px)!important;box-shadow:0 24px 50px rgba(0,0,0,.4),0 0 0 1px rgba(212,255,61,.4)!important}
+  .reveal{opacity:0;transform:translateY(30px);transition:all .8s ease}.reveal.visible{opacity:1;transform:translateY(0)}
+  .now-playing{position:fixed;bottom:0;left:0;right:0;z-index:999;background:#0a0a0c;color:#fff;display:flex;align-items:center;gap:14px;padding:12px 16px;border-top:2px solid #D4FF3D}
+  .now-playing img{width:44px;height:44px;object-fit:cover;border-radius:50%;animation:enzoSpin 8s linear infinite}
+  .now-playing .np-btn{background:#D4FF3D;color:#000;border:none;width:44px;height:44px;border-radius:50%;font-size:18px;cursor:pointer;animation:enzoPulse 2s infinite}
+  .now-playing .np-bar{flex:1;height:5px;background:#333;border-radius:10px;overflow:hidden;cursor:pointer}.now-playing .np-fill{height:100%;width:0%;background:#D4FF3D}
+  .eq{display:flex;gap:3px;align-items:flex-end;height:18px}.eq i{display:block;width:4px;background:#D4FF3D;animation:enzoEq .8s ease-in-out infinite;height:100%}.eq i:nth-child(2){animation-delay:.2s}.eq i:nth-child(3){animation-delay:.4s}.eq i:nth-child(4){animation-delay:.1s}
+  body{padding-bottom:70px}
+  .beat-card{background:#18181C;border:1px solid rgba(255,255,255,.08);border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:12px;transition:all .3s}
+  .beat-card:hover{transform:translateY(-8px);border-color:#D4FF3D;box-shadow:0 20px 40px rgba(212,255,61,.15)}
+  .beat-wave{display:flex;gap:4px;align-items:center;height:40px}
+  .beat-wave i{display:block;width:4px;background:#D4FF3D;border-radius:2px;animation:enzoBeat 1.2s ease-in-out infinite}
+  .beat-play{width:56px;height:56px;border-radius:50%;background:#D4FF3D;color:#000;border:none;font-size:20px;cursor:pointer;animation:enzoPulse 2s infinite}
+  .beat-play.playing{background:#fff}
+  .price-big{font-family:'Boldonse',sans-serif;font-size:32px;line-height:1;text-transform:uppercase}
+  .price-big span{font-size:15px;color:#888;font-family:'Inter Tight',sans-serif;text-transform:none}
+  .faq-card{cursor:pointer}.faq-card p{display:none}.faq-card.open p{display:block}
+  .faq-card.open{border-color:#D4FF3D!important}
+  #toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%) translateY(20px);background:#D4FF3D;color:#000;padding:12px 18px;border-radius:999px;font-weight:700;font-size:14px;opacity:0;pointer-events:none;transition:.3s;z-index:1000;max-width:90%;text-align:center}
+  #toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+  .stream-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:20px}
+  .stream-track{transition:border-color .3s}.stream-track:hover{border-color:#D4FF3D!important}
+  .calc-box{background:#111;border:1px solid rgba(212,255,61,.4);border-radius:16px;padding:20px}
+  .calc-box select,.calc-box input{width:100%;padding:12px;border-radius:10px;border:1px solid #333;background:#0a0a0c;color:#fff;margin-top:6px}
+  @media(max-width:720px){.now-playing .np-hide{display:none}.hero-media{animation:none}.marquee-track span{font-size:15px}.stream-grid{grid-template-columns:1fr!important}}
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container container--wide">
+      <nav class="nav" aria-label="Primary">
+        <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span> ENZOLOURENZO</a>
+        <div class="nav-links" role="navigation">
+          <a href="index.html">Home</a>
+          <a href="work.html">Music</a>
+          <a href="#beats">Beats</a>
+          <a href="studio.html">About</a>
+          <a href="services.html" aria-current="page">Shows</a>
+          <a href="contact.html">Booking</a>
+        </div>
+        <div class="nav-cta-row">
+          <a href="#beats" class="btn btn--primary btn--sm">Buy Beats
+            <svg class="arrow" width="14" height="10" viewBox="0 0 14 10" fill="none" aria-hidden="true"><path d="M1 5h12m0 0L9 1m4 4L9 9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" /></svg>
+          </a>
+          <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-drawer"><span aria-hidden="true"></span></button>
+        </div>
+      </nav>
+    </div>
+  </header>
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <button class="drawer-close" aria-label="Close menu">Close</button>
+    <a href="index.html">Home</a>
+    <a href="work.html">Music</a>
+    <a href="#beats">Beats</a>
+    <a href="studio.html">About</a>
+    <a href="services.html">Shows</a>
+    <a href="contact.html">Booking</a>
+  </div>
+  <main id="main">
+    <div class="marquee"><div class="marquee-track"><span>ENZOLOURENZO ★ BEATS FOR SALE ★ STUDIO SESSIONS ★ MIXING ★ FEATURES ★ SHOWS ★ BULAWAYO ★ BOOK NOW ★</span><span>ENZOLOURENZO ★ BEATS FOR SALE ★ STUDIO SESSIONS ★ MIXING ★ FEATURES ★ SHOWS ★ BULAWAYO ★ BOOK NOW ★</span></div></div>
+
+    <section class="hero">
+      <div class="container container--wide">
+        <div class="hero-grid">
+          <div class="hero-text">
+            <span class="eyebrow"><span class="dot" aria-hidden="true"></span>Three tiers · One producer · Bulawayo</span>
+            <h1 class="hero-headline">Three working<br /><span class="lime">scopes,</span> one<br />honest rate card.</h1>
+            <p class="hero-sub">Most producers bury their pricing in a "DM for price" message. ENZOLOURENZO does not — every song he has made in the last two years has fit into one of three tiers, and the rate is on the card. The conversation we want to have is about your song, not about the budget. Artist, producer, composer & beatmaker from Bulawayo — started music in high school.</p>
+            <div class="hero-cta-row"><a class="btn btn--primary btn--lg" href="#rates">See the rates</a><a class="btn btn--ghost btn--lg" href="#process">See the process</a></div>
+            <div class="hero-meta"><span><strong>2 — 5</strong> · days from beat to finished song</span><span aria-hidden="true">·</span><span><strong>24h</strong> · reply time</span><span aria-hidden="true">·</span><span><strong>50+</strong> · beats made</span></div>
+            <div class="hero-meta" style="margin-top:12px;"><span><a href="#" data-social="spotify">Spotify</a></span><span aria-hidden="true">·</span><span><a href="#" data-social="youtube">YouTube</a></span><span aria-hidden="true">·</span><span><a href="#" data-social="beatstars">BeatStars</a></span><span aria-hidden="true">·</span><span><a href="#" data-social="audiomack">Audiomack</a></span></div>
+          </div>
+          <div class="hero-media reveal"><img src="assets/img/services-hero.jpg" alt="ENZOLOURENZO studio in Bulawayo" /><div class="floating-tag ft-top"><span class="pill">Tier 02</span>Custom Beat + Song</div><div class="floating-tag ft-bottom">🎹 Prod. by ENZOLOURENZO · Bulawayo</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICE CALCULATOR - NEW WORKING -->
+    <section style="padding-top:0;">
+      <div class="container container--wide">
+        <div class="calc-box">
+          <h3 style="margin:0;">🧮 Quick Price Calculator — Know your price in 10 seconds</h3>
+          <p style="opacity:.7;margin:8px 0 16px;">Pick a service + how many. It calculates total, then sends it to Enzo pre-filled.</p>
+          <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;">
+            <div><label>Service</label><select id="calcService"><option value="30" data-name="Beat Lease">Beat Lease — $30</option><option value="80" data-name="Custom Beat">Custom Beat — $80</option><option value="150" data-name="Custom Beat + Full Song" selected>Custom Beat + Full Song — $150</option><option value="250" data-name="Exclusive + Feature">Exclusive + Feature — $250</option><option value="40" data-name="Mixing & Mastering">Mixing & Mastering — $40</option><option value="50" data-name="Songwriting">Songwriting / Hook — $50</option><option value="60" data-name="Studio Session">Studio Session — $60 / 2hrs</option></select></div>
+            <div><label>How many?</label><input id="calcQty" type="number" value="1" min="1" max="10" /></div>
+            <div><label>Your total</label><div id="calcTotal" style="font-size:28px;font-weight:800;color:#D4FF3D;padding:8px 0;">$150</div></div>
+          </div>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px;">
+            <button class="btn btn--primary" id="calcBookBtn">Book This — $150 →</button>
+            <button class="btn btn--ghost" id="calcWaBtn">💬 Send Price on WhatsApp</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STREAMING -->
+    <section id="streaming" style="background:#111;padding:50px 0;border-top:1px solid rgba(212,255,61,.2);border-bottom:1px solid rgba(212,255,61,.2);">
+      <div class="container container--wide">
+        <div class="section-head"><div><span class="eyebrow"><span class="dot"></span>Stream On Site</span><h2 style="color:#fff;">Hear the sound<br/>before you buy. 🎧</h2></div><p class="lede" style="color:#ccc;">Tap play. These are the beats / songs you can book. Same sound, your song next.</p></div>
+        <div class="stream-grid">
+          <div style="display:flex;flex-direction:column;gap:12px;">
+            <div class="stream-track" data-track="Midnight In Byo" data-audio="assets/audio/midnight-in-byo.mp3" data-cover="assets/img/work-atrium.jpg" style="display:flex;align-items:center;gap:14px;background:#18181C;border:1px solid rgba(255,255,255,.08);border-radius:14px;padding:12px;cursor:pointer;"><img src="assets/img/work-atrium.jpg" style="width:64px;height:64px;object-fit:cover;border-radius:10px;" /><button class="beat-play" data-play-track="Midnight In Byo" data-audio="assets/audio/midnight-in-byo.mp3" style="width:48px;height:48px;">▶</button><div style="flex:1;"><div style="color:#fff;font-weight:700;">Midnight In Byo</div><div style="color:#888;font-size:13px;">Amapiano · 2026</div></div><a href="contact.html?service=Beat%20Lease&beat=Midnight%20In%20Byo" style="background:#D4FF3D;color:#000;padding:8px 14px;border-radius:999px;font-weight:700;font-size:13px;text-decoration:none;">Buy Beat</a></div>
+            <div class="stream-track" data-track="Bulawayo Sunset" data-audio="assets/audio/bulawayo-sunset.mp3" data-cover="assets/img/work-food.jpg" style="display:flex;align-items:center;gap:14px;background:#18181C;border:1px solid rgba(255,255,255,.08);border-radius:14px;padding:12px;cursor:pointer;"><img src="assets/img/work-food.jpg" style="width:64px;height:64px;object-fit:cover;border-radius:10px;" /><button class="beat-play" data-play-track="Bulawayo Sunset" data-audio="assets/audio/bulawayo-sunset.mp3" style="width:48px;height:48px;">▶</button><div style="flex:1;"><div style="color:#fff;font-weight:700;">Bulawayo Sunset</div><div style="color:#888;font-size:13px;">Afrobeat · 2025</div></div><a href="contact.html?service=Beat%20Lease&beat=Bulawayo%20Sunset" style="background:#fff;color:#000;padding:8px 14px;border-radius:999px;font-weight:700;font-size:13px;text-decoration:none;">Buy Beat</a></div>
+            <div class="stream-track" data-track="High School Dreams" data-audio="assets/audio/high-school-dreams.mp3" data-cover="assets/img/work-portrait-1.jpg" style="display:flex;align-items:center;gap:14px;background:#18181C;border:1px solid rgba(255,255,255,.08);border-radius:14px;padding:12px;cursor:pointer;"><img src="assets/img/work-portrait-1.jpg" style="width:64px;height:64px;object-fit:cover;border-radius:10px;" /><button class="beat-play" data-play-track="High School Dreams" data-audio="assets/audio/high-school-dreams.mp3" style="width:48px;height:48px;">▶</button><div style="flex:1;"><div style="color:#fff;font-weight:700;">High School Dreams</div><div style="color:#888;font-size:13px;">Trap · 140 BPM</div></div><a href="contact.html?service=Beat%20Lease&beat=High%20School%20Dreams" style="background:#fff;color:#000;padding:8px 14px;border-radius:999px;font-weight:700;font-size:13px;text-decoration:none;">Buy Beat</a></div>
+          </div>
+          <div style="background:#0a0a0c;border:1px solid rgba(212,255,61,.4);border-radius:18px;padding:24px;text-align:center;align-self:start;"><img id="streamCover" src="assets/img/work-atrium.jpg" style="width:100%;height:200px;object-fit:cover;border-radius:14px;" /><h3 id="streamNowTitle" style="color:#fff;margin:14px 0 4px;">Midnight In Byo</h3><p style="color:#888;font-size:14px;margin:0;">Prod. by ENZOLOURENZO</p><div style="display:flex;gap:10px;justify-content:center;margin-top:16px;"><button id="streamPrev" style="width:48px;height:48px;border-radius:50%;background:#222;color:#fff;border:none;font-size:18px;cursor:pointer;">⏮</button><button id="streamPlayBig" data-play-track="Midnight In Byo" data-audio="assets/audio/midnight-in-byo.mp3" style="width:64px;height:64px;border-radius:50%;background:#D4FF3D;color:#000;border:none;font-size:22px;cursor:pointer;">▶</button><button id="streamNext" style="width:48px;height:48px;border-radius:50%;background:#222;color:#fff;border:none;font-size:18px;cursor:pointer;">⏭</button></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BEATS -->
+    <section id="beats">
+      <div class="container container--wide">
+        <div class="section-head"><div><span class="eyebrow"><span class="dot" aria-hidden="true"></span>Beats For Sale · Prod. by ENZOLOURENZO</span><h2>Beats for sale.<br />Pick yours.</h2></div><p class="lede">Original beats from scratch in Bulawayo. Amapiano, Afrobeat, Trap, Hip Hop. Lease $30 · Exclusive $150 · Custom $80+. Stems included. Instant delivery.</p></div>
+        <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:20px;">
+          <div class="beat-card reveal"><div style="display:flex;justify-content:space-between;"><span style="background:#D4FF3D;color:#000;padding:4px 10px;border-radius:20px;font-size:12px;font-weight:700;">AMAPIANO</span><span style="color:#888;font-size:12px;">120 BPM · C Min</span></div><h3 style="margin:0;">MIDNIGHT IN BYO TYPE BEAT</h3><div class="beat-wave"><i style="height:30px;"></i><i style="height:45px;animation-delay:.1s"></i><i style="height:20px;animation-delay:.2s"></i><i style="height:50px;animation-delay:.3s"></i><i style="height:35px"></i><i style="height:48px;animation-delay:.1s"></i><i style="height:25px"></i><i style="height:40px"></i></div><div style="display:flex;align-items:center;gap:12px;"><button class="beat-play" data-play-track="Midnight In Byo Type Beat" data-audio="assets/audio/midnight-in-byo-type-beat.mp3">▶</button><div><div style="font-weight:700;">$30 Lease · $150 Exclusive</div><div style="font-size:12px;opacity:.7;">Log drums, pads, bass — Byo nights</div></div></div><a class="btn btn--ghost" href="contact.html?service=Beat%20Lease&beat=Midnight%20In%20Byo%20Type%20Beat">Buy This Beat →</a></div>
+          <div class="beat-card reveal"><div style="display:flex;justify-content:space-between;"><span style="background:#fff;color:#000;padding:4px 10px;border-radius:20px;font-size:12px;font-weight:700;">AFROBEAT</span><span style="color:#888;font-size:12px;">105 BPM · G Maj</span></div><h3 style="margin:0;">BULAWAYO SUNSET</h3><div class="beat-wave"><i style="height:40px;"></i><i style="height:25px;animation-delay:.2s"></i><i style="height:48px"></i><i style="height:30px;animation-delay:.1s"></i><i style="height:52px"></i><i style="height:22px"></i><i style="height:44px"></i><i style="height:28px"></i></div><div style="display:flex;align-items:center;gap:12px;"><button class="beat-play" data-play-track="Bulawayo Sunset" data-audio="assets/audio/bulawayo-sunset.mp3">▶</button><div><div style="font-weight:700;">$30 Lease · $150 Exclusive</div><div style="font-size:12px;opacity:.7;">Guitar, soft drums, sunshine vibes</div></div></div><a class="btn btn--ghost" href="contact.html?service=Beat%20Lease&beat=Bulawayo%20Sunset">Buy This Beat →</a></div>
+          <div class="beat-card reveal"><div style="display:flex;justify-content:space-between;"><span style="background:#111;color:#D4FF3D;border:1px solid #D4FF3D;padding:4px 10px;border-radius:20px;font-size:12px;font-weight:700;">TRAP</span><span style="color:#888;font-size:12px;">140 BPM · F Min</span></div><h3 style="margin:0;">HIGH SCHOOL DREAMS</h3><div class="beat-wave"><i style="height:25px;"></i><i style="height:52px;animation-delay:.1s"></i><i style="height:35px"></i><i style="height:48px;animation-delay:.2s"></i><i style="height:20px"></i><i style="height:44px"></i><i style="height:38px"></i><i style="height:50px"></i></div><div style="display:flex;align-items:center;gap:12px;"><button class="beat-play" data-play-track="High School Dreams" data-audio="assets/audio/high-school-dreams.mp3">▶</button><div><div style="font-weight:700;">$30 Lease · $150 Exclusive</div><div style="font-size:12px;opacity:.7;">808s, dark keys, hard drums</div></div></div><a class="btn btn--ghost" href="contact.html?service=Beat%20Lease&beat=High%20School%20Dreams">Buy This Beat →</a></div>
+          <div class="beat-card reveal"><div style="display:flex;justify-content:space-between;"><span style="background:#D4FF3D;color:#000;padding:4px 10px;border-radius:20px;font-size:12px;font-weight:700;">AMAPIANO</span><span style="color:#888;font-size:12px;">112 BPM · A Min</span></div><h3 style="margin:0;">CITY LIGHTS BYO</h3><div class="beat-wave"><i style="height:35px;"></i><i style="height:50px;animation-delay:.1s"></i><i style="height:28px"></i><i style="height:44px;animation-delay:.2s"></i><i style="height:32px"></i><i style="height:52px"></i><i style="height:24px"></i><i style="height:42px"></i></div><div style="display:flex;align-items:center;gap:12px;"><button class="beat-play" data-play-track="City Lights Byo" data-audio="assets/audio/midnight-in-byo-type-beat.mp3">▶</button><div><div style="font-weight:700;">$30 Lease · $150 Exclusive</div><div style="font-size:12px;opacity:.7;">Shakers, log drums, deep bass</div></div></div><a class="btn btn--ghost" href="contact.html?service=Beat%20Lease&beat=City%20Lights%20Byo">Buy This Beat →</a></div>
+          <div class="beat-card reveal"><div style="display:flex;justify-content:space-between;"><span style="background:#fff;color:#000;padding:4px 10px;border-radius:20px;font-size:12px;font-weight:700;">AFROBEAT</span><span style="color:#888;font-size:12px;">98 BPM · D Maj</span></div><h3 style="margin:0;">FEEL IT</h3><div class="beat-wave"><i style="height:28px;"></i><i style="height:44px;animation-delay:.2s"></i><i style="height:36px"></i><i style="height:52px;animation-delay:.1s"></i><i style="height:30px"></i><i style="height:46px"></i><i style="height:24px"></i><i style="height:40px"></i></div><div style="display:flex;align-items:center;gap:12px;"><button class="beat-play" data-play-track="Feel It" data-audio="assets/audio/no-sleep.mp3">▶</button><div><div style="font-weight:700;">$30 Lease · $150 Exclusive</div><div style="font-size:12px;opacity:.7;">Smooth, love song, radio ready</div></div></div><a class="btn btn--ghost" href="contact.html?service=Beat%20Lease&beat=Feel%20It">Buy This Beat →</a></div>
+          <div class="beat-card reveal"><div style="display:flex;justify-content:space-between;"><span style="background:#111;color:#D4FF3D;border:1px solid #D4FF3D;padding:4px 10px;border-radius:20px;font-size:12px;font-weight:700;">HIP HOP</span><span style="color:#888;font-size:12px;">90 BPM · E Min</span></div><h3 style="margin:0;">FROM BYO WITH LOVE</h3><div class="beat-wave"><i style="height:42px;"></i><i style="height:26px;animation-delay:.1s"></i><i style="height:50px"></i><i style="height:32px;animation-delay:.2s"></i><i style="height:46px"></i><i style="height:22px"></i><i style="height:48px"></i><i style="height:30px"></i></div><div style="display:flex;align-items:center;gap:12px;"><button class="beat-play" data-play-track="From Byo With Love" data-audio="assets/audio/high-school-dreams.mp3">▶</button><div><div style="font-weight:700;">$30 Lease · $150 Exclusive</div><div style="font-size:12px;opacity:.7;">Soul sample, boom bap, storytelling</div></div></div><a class="btn btn--ghost" href="contact.html?service=Beat%20Lease&beat=From%20Byo%20With%20Love">Buy This Beat →</a></div>
+        </div>
+        <div class="center-row" style="margin-top:24px;justify-content:center;"><a class="btn btn--primary btn--lg" href="contact.html?service=Custom%20Beat">🎹 Request Custom Beat — $80+ →</a></div>
+      </div>
+    </section>
+
+    <!-- Tiers -->
+    <section id="rates">
+      <div class="container container--wide">
+        <div class="section-head"><div><span class="eyebrow"><span class="dot" aria-hidden="true"></span>Producer services · Rates</span><h2>Lease. Custom.<br />Exclusive + Feature.</h2></div><p class="lede">The tier maps to the scope of your song, not to how famous you are. A new artist can sit in Exclusive; a big artist can sit in Lease. The right tier is the one that fits your song, and Enzo will tell you which on the first DM.</p></div>
+        <div class="tier-grid">
+          <article class="tier-card reveal"><span class="label">Tier 01</span><h3>Beat Lease</h3><span class="tier-meta">From $30 · 1 beat · Delivery 24h</span><hr class="tier-divider" /><div class="price-big">$30 <span>/ beat</span></div><p style="margin-top:12px;">For artists who found their beat. Lease it, record on it, release it. Quick, clean, no stress.</p><ul class="tier-list"><li>MP3 + WAV file</li><li>Use on Spotify, YouTube, Apple Music</li><li>Credit: Prod. by ENZOLOURENZO</li><li>Up to 50k streams</li><li>Delivery in 24 hours</li><li>1 revision — tempo / key tweak</li></ul><a class="btn btn--ghost" href="contact.html?service=Beat%20Lease">Lease a beat →</a></article>
+          <article class="tier-card featured reveal"><span class="label">Tier 02 · most booked</span><h3>Custom Beat + Full Song</h3><span class="tier-meta">From $150 · 2 — 5 days · Bulawayo studio</span><hr class="tier-divider" /><div class="price-big">$150 <span>/ song</span></div><p style="margin-top:12px;">ENZOLOURENZO's principal tier — your idea built from scratch. Beat, hook, recording, mix & master.</p><ul class="tier-list"><li>Custom beat made just for you — Amapiano / Afrobeat / Trap / Hip Hop</li><li>Hook / melody composed by Enzo</li><li>Studio recording session in Bulawayo (or send vocals online)</li><li>Mixing & mastering included</li><li>Full deliverables — MP3, WAV, stems</li><li>2 revisions included</li><li>Release ready for Spotify / Radio</li></ul><a class="btn btn--dark" href="contact.html?service=Custom%20Beat%20%2B%20Full%20Song">Book custom song →</a></article>
+          <article class="tier-card reveal"><span class="label">Tier 03</span><h3>Exclusive + Feature</h3><span class="tier-meta">From $250 · Beat is yours only</span><hr class="tier-divider" /><div class="price-big">$250 <span>/ package</span></div><p style="margin-top:12px;">A long-form collab — Enzo as your producer AND feature artist. Exclusive beat, Enzo verse/hook, promo on his pages.</p><ul class="tier-list"><li>Exclusive beat — never sold again</li><li>Full stems + project file</li><li>Enzo feature — verse or hook</li><li>Mixing & mastering</li><li>Promo on Enzo's Instagram / TikTok</li><li>Full ownership for you</li><li>Press & promo support for release</li></ul><a class="btn btn--ghost" href="contact.html?service=Exclusive%20%2B%20Feature">Get exclusive + feature →</a></article>
+        </div>
+        <p class="mono" style="text-align: center; color: var(--fg-mute); margin-top: 24px;">All rates are starting points · Enzo will quote a fixed scope after the first DM · no hidden fees · all beats are 100% original, made in Bulawayo.</p>
+        <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:24px;">
+          <div class="beat-card reveal" style="background:#fff;color:#000;border-color:rgba(0,0,0,.1);"><span style="font-family:'Geist Mono',monospace;font-size:12px;letter-spacing:.12em;color:#666;">04 / MIXING & MASTERING</span><h3 style="margin:0;color:#000;">Mix Your Song — $40</h3><p style="margin:0;color:#444;">Send your vocals + beat. Get clean, loud, radio-ready mix back in 48h.</p><a href="contact.html?service=Mixing%20%26%20Mastering" style="color:#000;font-weight:700;">Book Mix →</a></div>
+          <div class="beat-card reveal" style="background:#fff;color:#000;border-color:rgba(0,0,0,.1);"><span style="font-family:'Geist Mono',monospace;font-size:12px;letter-spacing:.12em;color:#666;">05 / SONGWRITING / COMPOSING</span><h3 style="margin:0;color:#000;">Hook / Song Written — $50</h3><p style="margin:0;color:#444;">Need a hook? Chorus? Full song? Enzo composes melody + lyrics for you.</p><a href="contact.html?service=Songwriting" style="color:#000;font-weight:700;">Book Writing →</a></div>
+          <div class="beat-card reveal" style="background:#fff;color:#000;border-color:rgba(0,0,0,.1);"><span style="font-family:'Geist Mono',monospace;font-size:12px;letter-spacing:.12em;color:#666;">06 / STUDIO SESSION + SHOWS</span><h3 style="margin:0;color:#000;">Studio $60 / 2hrs · Shows DM</h3><p style="margin:0;color:#444;">Record in Bulawayo with Enzo producing. Shows: clubs, festivals, schools — DM date + city.</p><a href="contact.html?service=Studio%20Session" style="color:#000;font-weight:700;">Book Studio / Show →</a></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process -->
+    <section id="process">
+      <div class="container container--wide">
+        <div class="section-head"><div><span class="eyebrow"><span class="dot" aria-hidden="true"></span>How we work</span><h2>From the first<br />DM to the<br />released song.</h2></div><p class="lede">Every song moves through the same eight phases, regardless of tier. Most songs take 2–5 days; the fastest lease beat shipped in 24h; the longest EP took 3 weeks.</p></div>
+        <div class="process-grid">
+          <article class="process-card reveal"><h3>1. DM Your Idea</h3><p>Send voice note, reference song, or just “Amapiano, sad vibes, 120 BPM”. Free, always. Enzo replies in 24h.</p></article>
+          <article class="process-card reveal"><h3>2. Scope & Price</h3><p>Within 24 hours: fixed beat / song scope, fixed price, proposed delivery date. No estimate creep.</p></article>
+          <article class="process-card reveal"><h3>3. Beat Making</h3><p>Drums, bass, keys, melody — made from scratch in Bulawayo. You hear a preview, you say yes / change it.</p></article>
+          <article class="process-card reveal"><h3>4. Hook / Writing</h3><p>One-hour writing session. Enzo composes hook / melody / lyrics with you, or for you.</p></article>
+          <article class="process-card reveal"><h3>5. Record</h3><p>Record in Bulawayo studio, or send vocals online. Enzo coaches delivery, ad-libs, harmonies.</p></article>
+          <article class="process-card reveal"><h3>6. Selects / Preview</h3><p>Within 24 hours of recording, you get a preview mix — clean, captioned, ready to choose your final take.</p></article>
+          <article class="process-card reveal"><h3>7. Mix & Master</h3><p>2–3 days in-house. Two rounds of revisions standard, more on Exclusive + Feature.</p></article>
+          <article class="process-card reveal"><h3>8. Delivery & Release</h3><p>MP3, WAV, stems, cover art guide, release checklist — all in one delivery. Tag: Prod. by ENZOLOURENZO.</p></article>
+        </div>
+        <div style="text-align:center;margin-top:24px;"><a class="btn btn--primary btn--lg" href="contact.html?service=Custom%20Beat">Start At Step 1 — DM Your Idea →</a></div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="tile-section">
+      <div class="container container--narrow">
+        <div class="section-head"><div><span class="eyebrow eyebrow--on-tile"><span class="dot" aria-hidden="true"></span>Frequent questions</span><h2>The questions<br />artists ask first.</h2></div><p class="lede">Tap a question to open it. If your question is not here, send Enzo a note — DM on Instagram @enzolourenzo.</p></div>
+        <div class="faq-grid">
+          <div class="faq-card reveal"><h3>How far ahead do you book? +</h3><p>Lease beats: same day / 24h. Custom songs: 2–5 days. Studio sessions: book 1 week ahead. Shows: book 2–4 weeks ahead.</p></div>
+          <div class="faq-card reveal"><h3>Do you work with artists outside Bulawayo? +</h3><p>Yes — beats, mixing and writing work worldwide. Send vocals online from anywhere. Studio sessions are in Bulawayo.</p></div>
+          <div class="faq-card reveal"><h3>Lease vs Exclusive — what's the difference? +</h3><p>Lease $30 = you can use the beat, but Enzo can still sell it to others. Exclusive $150 = beat is yours only, never sold again, with stems.</p></div>
+          <div class="faq-card reveal"><h3>Can I book just a studio session? +</h3><p>Yes. $60 / 2hrs in Bulawayo. Beat + recording + rough mix included. DM Enzo to lock your date.</p></div>
+          <div class="faq-card reveal"><h3>Do you use AI beats? +</h3><p>No. Every beat is made from scratch by Enzo — drums, bass, keys, melody. He will gladly mix and master — but the beat is human-made.</p></div>
+          <div class="faq-card reveal"><h3>What if I hate the first beat? +</h3><p>Every custom tier includes 2 revisions. If the second still misses, Enzo makes a new beat at studio cost — this has happened twice, and both songs still dropped.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing-cta">
+      <div class="container container--narrow">
+        <span class="label" style="color: rgba(10,10,12,0.6);">Booking · Beats · 2026 · Bulawayo</span>
+        <h2>Tell us the<br />shape of the song.</h2>
+        <p class="lede">ENZOLOURENZO will read your first DM inside 24 hours, and will get back the same week with a beat, a price and a plan. No long form.</p>
+        <div class="cta-row">
+          <a class="btn btn--dark btn--lg" href="contact.html?service=Beat%20Lease">🎹 Book / Buy Beats
+            <svg class="arrow" width="16" height="10" viewBox="0 0 14 10" fill="none" aria-hidden="true"><path d="M1 5h12m0 0L9 1m4 4L9 9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" /></svg>
+          </a>
+          <a class="btn btn--ghost btn--lg" href="work.html">Listen to music</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container container--wide">
+      <div class="footer-top">
+        <div class="footer-brand"><span class="brand"><span class="brand-mark" aria-hidden="true"></span> ENZOLOURENZO</span><p>Artist, producer, composer & beatmaker from Bulawayo, Zimbabwe. Started music in high school. Beats, songs, shows.</p><span class="label">Booking · Beats · Instagram / TikTok / YouTube @enzolourenzo</span></div>
+        <div><h4>Producer</h4><ul><li><a href="studio.html">About</a></li><li><a href="studio.html">Producer Story</a></li><li><a href="services.html">Services</a></li><li><a href="services.html#rates">Rates</a></li></ul></div>
+        <div><h4>Music</h4><ul><li><a href="work.html">All Music</a></li><li><a href="work.html#beats">Beats For Sale</a></li><li><a href="work.html#archive">Discography</a></li><li><a href="#" data-social="youtube">Videos</a></li></ul></div>
+        <div><h4>Connect</h4><ul><li><a href="contact.html">Book a Show / Studio</a></li><li><a href="#" data-social="spotify">Spotify</a></li><li><a href="#" data-social="youtube">YouTube</a></li><li><a href="#" data-social="instagram">Instagram</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><span>© 2026 ENZOLOURENZO · Bulawayo, Zimbabwe · Built by Virtue Creative · We make it happen.</span><div class="footer-meta-links"><a href="contact.html">Booking</a><a href="studio.html">About</a><a href="services.html#beats">Beats</a></div></div>
+    </div>
+  </footer>
+
+  <div class="now-playing">
+    <img id="npImg" src="assets/img/work-atrium.jpg" alt="Now playing" />
+    <div style="min-width:110px;"><div style="font-weight:700;font-size:14px;" id="npTitle">Midnight In Byo</div><div style="font-size:12px;opacity:.7;">Prod. by ENZOLOURENZO</div></div>
+    <div class="eq np-hide"><i></i><i></i><i></i><i></i></div>
+    <button class="np-btn" id="npBtn">▶</button>
+    <div class="np-bar np-hide" id="npBar"><div class="np-fill" id="npFill"></div></div>
+    <span class="np-hide" style="font-size:12px;" id="npTime">0:00 / 0:00</span>
+    <a href="#beats" style="color:#D4FF3D;font-size:13px;font-weight:700;">BUY BEAT →</a>
+  </div>
+  <div id="toast"></div>
+  <audio id="audioPlayer" preload="none"></audio>
+
+  <script src="assets/js/site.js" defer></script>
+  <script>
+  const ENZO={whatsapp:"2630000000000",spotify:"https://open.spotify.com/",youtube:"https://youtube.com/@enzolourenzo",instagram:"https://instagram.com/enzolourenzo",tiktok:"https://tiktok.com/@enzolourenzo",beatstars:"https://beatstars.com/enzolourenzo",audiomack:"https://audiomack.com/enzolourenzo"};
+  const SOCIALS={spotify:ENZO.spotify,youtube:ENZO.youtube,instagram:ENZO.instagram,tiktok:ENZO.tiktok,beatstars:ENZO.beatstars,audiomack:ENZO.audiomack};
+  function toast(m){const t=document.getElementById('toast');t.textContent=m;t.classList.add('show');clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove('show'),3500);}
+  (function(){const toggle=document.querySelector('.nav-toggle'),drawer=document.getElementById('mobile-drawer'),close=document.querySelector('.drawer-close');if(!toggle||!drawer)return;toggle.addEventListener('click',()=>{drawer.setAttribute('aria-hidden','false');drawer.style.display='flex';});if(close)close.addEventListener('click',()=>{drawer.setAttribute('aria-hidden','true');drawer.style.display='';});drawer.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{drawer.setAttribute('aria-hidden','true');drawer.style.display='';}));})();
+  const els=document.querySelectorAll('.reveal');const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible')}),{threshold:.15});els.forEach(el=>obs.observe(el));
+  document.querySelectorAll('[data-social]').forEach(a=>{a.addEventListener('click',e=>{const url=SOCIALS[a.dataset.social];if(url)window.open(url,'_blank');if(a.getAttribute('href')==='#')e.preventDefault();});});
+  // CALCULATOR
+  function calcUpdate(){
+    const sel=document.getElementById('calcService');const price=parseInt(sel.value);const qty=parseInt(document.getElementById('calcQty').value)||1;const total=price*qty;
+    document.getElementById('calcTotal').textContent='$'+total;
+    document.getElementById('calcBookBtn').textContent='Book This — $'+total+' →';
+    return {name:sel.options[sel.selectedIndex].dataset.name,price,qty,total};
+  }
+  document.getElementById('calcService')?.addEventListener('change',calcUpdate);
+  document.getElementById('calcQty')?.addEventListener('input',calcUpdate);calcUpdate();
+  document.getElementById('calcBookBtn')?.addEventListener('click',()=>{const c=calcUpdate();window.location.href='contact.html?service='+encodeURIComponent(c.name)+'&qty='+c.qty+'&total='+c.total;});
+  document.getElementById('calcWaBtn')?.addEventListener('click',()=>{const c=calcUpdate();const msg='Hi Enzo, I want: '+c.name+' x'+c.qty+' = $'+c.total+'. Can we start?';window.open('https://wa.me/'+ENZO.whatsapp+'?text='+encodeURIComponent(msg),'_blank');});
+  // AUDIO
+  const audio=document.getElementById('audioPlayer'),npBtn=document.getElementById('npBtn'),npTitle=document.getElementById('npTitle'),npFill=document.getElementById('npFill'),npTime=document.getElementById('npTime'),npBar=document.getElementById('npBar');
+  let currentTrack=null,currentBtn=null;
+  function fmt(s){if(!isFinite(s))return '0:00';const m=Math.floor(s/60),sec=Math.floor(s%60);return m+':'+String(sec).padStart(2,'0');}
+  function setPlaying(btn,track,src){
+    if(currentTrack===track && !audio.paused){audio.pause();return;}
+    if(currentTrack===track && audio.paused){audio.play();return;}
+    currentTrack=track;currentBtn=btn;npTitle.textContent=track;
+    document.querySelectorAll('.beat-play, [data-play-track]').forEach(b=>{b.textContent='▶';b.classList.remove('playing');});
+    if(btn){btn.textContent='⏸';btn.classList.add('playing');}
+    npBtn.textContent='⏸';audio.src=src;
+    audio.play().catch(()=>{toast('🎹 Preview not uploaded yet — DM @enzolourenzo. Add MP3 to '+src);npBtn.textContent='▶';if(btn){btn.textContent='▶';btn.classList.remove('playing');}});
+    toast('▶ Now playing: '+track+' — Prod. by ENZOLOURENZO');
+  }
+  document.querySelectorAll('[data-play-track]').forEach(btn=>{btn.addEventListener('click',e=>{e.preventDefault();e.stopPropagation();setPlaying(btn,btn.dataset.playTrack,btn.dataset.audio||'assets/audio/midnight-in-byo.mp3');});});
+  npBtn.addEventListener('click',()=>{if(!audio.src){setPlaying(npBtn,'Midnight In Byo','assets/audio/midnight-in-byo.mp3');return;}if(audio.paused){audio.play();npBtn.textContent='⏸';}else{audio.pause();npBtn.textContent='▶';}});
+  audio.addEventListener('timeupdate',()=>{if(audio.duration){npFill.style.width=(audio.currentTime/audio.duration*100)+'%';npTime.textContent=fmt(audio.currentTime)+' / '+fmt(audio.duration);}});
+  audio.addEventListener('ended',()=>{npBtn.textContent='▶';npFill.style.width='0%';if(currentBtn){currentBtn.textContent='▶';currentBtn.classList.remove('playing');}currentTrack=null;});
+  audio.addEventListener('pause',()=>{npBtn.textContent='▶';});audio.addEventListener('play',()=>{npBtn.textContent='⏸';});
+  npBar?.addEventListener('click',e=>{if(!audio.duration)return;const r=npBar.getBoundingClientRect();audio.currentTime=((e.clientX-r.left)/r.width)*audio.duration;});
+  // FAQ accordion
+  document.querySelectorAll('.faq-card').forEach(card=>{card.addEventListener('click',()=>{const wasOpen=card.classList.contains('open');document.querySelectorAll('.faq-card').forEach(c=>c.classList.remove('open'));if(!wasOpen)card.classList.add('open');});});
+  // STREAMING
+  const streamTracks=[...document.querySelectorAll('.stream-track')];
+  function playStreamTrack(i){const t=streamTracks[i];if(!t)return;const btn=t.querySelector('[data-play-track]');document.getElementById('streamNowTitle').textContent=t.dataset.track;document.getElementById('streamCover').src=t.dataset.cover;document.getElementById('streamPlayBig').dataset.playTrack=t.dataset.track;document.getElementById('streamPlayBig').dataset.audio=t.dataset.audio;streamTracks.forEach(x=>x.style.borderColor='rgba(255,255,255,.08)');t.style.borderColor='#D4FF3D';if(btn)btn.click();}
+  streamTracks.forEach((t,i)=>{t.addEventListener('click',e=>{if(e.target.closest('a'))return;playStreamTrack(i);});});
+  let streamIdx=0;
+  document.getElementById('streamPrev')?.addEventListener('click',()=>{streamIdx=(streamIdx-1+streamTracks.length)%streamTracks.length;playStreamTrack(streamIdx);});
+  document.getElementById('streamNext')?.addEventListener('click',()=>{streamIdx=(streamIdx+1)%streamTracks.length;playStreamTrack(streamIdx);});
+  document.getElementById('streamPlayBig')?.addEventListener('click',()=>{const b=document.getElementById('streamPlayBig');setPlaying(b,b.dataset.playTrack,b.dataset.audio);});
+  document.querySelectorAll('a[href^="#"]').forEach(a=>{a.addEventListener('click',e=>{const id=a.getAttribute('href');if(id.length>1){const el=document.querySelector(id);if(el){e.preventDefault();el.scrollIntoView({behavior:'smooth'});}}});});
+  </script>
+</body>
+</html>

@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ENZOLOURENZO · Contact / Booking — Beats, Studio, Shows | Bulawayo</title>
+  <meta name="description" content="Book ENZOLOURENZO. Beats for sale, custom beats, studio sessions, mixing, features, shows. Artist, producer, composer & beatmaker from Bulawayo. Replies within 24 hours." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Boldonse&family=Inter+Tight:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <style>
+  @keyframes enzoFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+  @keyframes enzoPulse{0%{box-shadow:0 0 0 0 rgba(212,255,61,.65)}70%{box-shadow:0 0 0 18px rgba(212,255,61,0)}100%{box-shadow:0 0 0 0 rgba(212,255,61,0)}}
+  @keyframes enzoMarquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+  @keyframes enzoShine{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+  @keyframes enzoDot{0%,100%{transform:scale(1)}50%{transform:scale(1.7)}}
+  @keyframes enzoSpin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+  @keyframes enzoEq{0%,100%{transform:scaleY(.3)}50%{transform:scaleY(1)}}
+  @keyframes enzoGlow{0%,100%{text-shadow:0 0 20px rgba(212,255,61,.2)}50%{text-shadow:0 0 40px rgba(212,255,61,.6)}}
+  .hero-media{animation:enzoFloat 5s ease-in-out infinite;border:2px solid rgba(212,255,61,.35)}
+  .hero-headline{animation:enzoGlow 3.5s ease-in-out infinite}
+  .hero-headline .lime{background:linear-gradient(90deg,#D4FF3D,#fff,#D4FF3D);background-size:200% auto;-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;animation:enzoShine 3s linear infinite}
+  .eyebrow .dot{animation:enzoDot 1.2s infinite}
+  .btn--primary{animation:enzoPulse 2s infinite}
+  .btn{transition:all .3s ease!important}.btn:hover{transform:translateY(-2px) scale(1.02)!important}
+  .marquee{overflow:hidden;background:#D4FF3D;color:#000;padding:14px 0;font-weight:800;text-transform:uppercase;transform:rotate(-1deg);margin:20px 0 0}
+  .marquee-track{display:flex;width:max-content;animation:enzoMarquee 18s linear infinite}
+  .marquee-track span{white-space:nowrap;padding:0 18px;font-size:18px;font-family:'Boldonse',sans-serif}
+  .channel-card{transition:transform .4s ease,border-color .3s ease!important}
+  .channel-card:hover{transform:translateY(-8px);border-color:#D4FF3D!important}
+  .reveal{opacity:0;transform:translateY(30px);transition:all .8s ease}.reveal.visible{opacity:1;transform:translateY(0)}
+  .now-playing{position:fixed;bottom:0;left:0;right:0;z-index:999;background:#0a0a0c;color:#fff;display:flex;align-items:center;gap:14px;padding:12px 16px;border-top:2px solid #D4FF3D}
+  .now-playing img{width:44px;height:44px;object-fit:cover;border-radius:50%;animation:enzoSpin 8s linear infinite}
+  .now-playing .np-btn{background:#D4FF3D;color:#000;border:none;width:44px;height:44px;border-radius:50%;font-size:18px;cursor:pointer;animation:enzoPulse 2s infinite}
+  .now-playing .np-bar{flex:1;height:5px;background:#333;border-radius:10px;overflow:hidden;cursor:pointer}.now-playing .np-fill{height:100%;width:0%;background:#D4FF3D}
+  .eq{display:flex;gap:3px;align-items:flex-end;height:18px}.eq i{display:block;width:4px;background:#D4FF3D;animation:enzoEq .8s ease-in-out infinite;height:100%}.eq i:nth-child(2){animation-delay:.2s}.eq i:nth-child(3){animation-delay:.4s}.eq i:nth-child(4){animation-delay:.1s}
+  body{padding-bottom:70px}
+  .quick-btn{display:inline-flex;align-items:center;gap:8px;padding:12px 18px;border-radius:999px;font-weight:700;font-size:14px;text-decoration:none;cursor:pointer;border:none}
+  .quick-btn.wa{background:#25D366;color:#000}.quick-btn.ig{background:#111;color:#fff;border:1px solid rgba(255,255,255,.2)}.quick-btn.yt{background:#FF0000;color:#fff}
+  #toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%) translateY(20px);background:#D4FF3D;color:#000;padding:12px 18px;border-radius:999px;font-weight:700;font-size:14px;opacity:0;pointer-events:none;transition:.3s;z-index:1000;max-width:90%;text-align:center}
+  #toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+  #bookingBanner{display:none;background:#D4FF3D;color:#000;padding:14px 18px;border-radius:14px;font-weight:700;margin-bottom:18px;text-align:center}
+  .form-field input,.form-field select,.form-field textarea{width:100%}
+  @media(max-width:720px){.now-playing .np-hide{display:none}.hero-media{animation:none}.marquee-track span{font-size:15px}}
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container container--wide">
+      <nav class="nav" aria-label="Primary">
+        <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span> ENZOLOURENZO</a>
+        <div class="nav-links" role="navigation">
+          <a href="index.html">Home</a>
+          <a href="work.html">Music</a>
+          <a href="services.html#beats">Beats</a>
+          <a href="studio.html">About</a>
+          <a href="services.html">Shows</a>
+          <a href="contact.html" aria-current="page">Booking</a>
+        </div>
+        <div class="nav-cta-row">
+          <a href="#intake" class="btn btn--primary btn--sm">Book Now
+            <svg class="arrow" width="14" height="10" viewBox="0 0 14 10" fill="none" aria-hidden="true"><path d="M1 5h12m0 0L9 1m4 4L9 9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" /></svg>
+          </a>
+          <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-drawer"><span aria-hidden="true"></span></button>
+        </div>
+      </nav>
+    </div>
+  </header>
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <button class="drawer-close" aria-label="Close menu">Close</button>
+    <a href="index.html">Home</a>
+    <a href="work.html">Music</a>
+    <a href="services.html#beats">Beats</a>
+    <a href="studio.html">About</a>
+    <a href="services.html">Shows</a>
+    <a href="contact.html">Booking</a>
+  </div>
+  <main id="main">
+    <div class="marquee"><div class="marquee-track"><span>ENZOLOURENZO ★ BOOK BEATS ★ BOOK STUDIO ★ BOOK SHOWS ★ BULAWAYO ★ REPLY IN 24H ★</span><span>ENZOLOURENZO ★ BOOK BEATS ★ BOOK STUDIO ★ BOOK SHOWS ★ BULAWAYO ★ REPLY IN 24H ★</span></div></div>
+
+    <section class="hero">
+      <div class="container container--wide">
+        <div class="hero-grid">
+          <div class="hero-text">
+            <span class="eyebrow"><span class="dot" aria-hidden="true"></span>Reply within 24 hours · Bulawayo</span>
+            <h1 class="hero-headline">Send a real<br /><span class="lime">first note,</span> get<br />a real reply.</h1>
+            <p class="hero-sub">No inbox bot. Every note that lands here is read by ENZOLOURENZO himself — artist, producer, composer & beatmaker from Bulawayo. He answers himself, with a real beat, a real price, and a real plan. Started music in high school. Now full studio.</p>
+            <div class="hero-cta-row"><a class="btn btn--primary btn--lg" href="#intake">Book Beat / Studio</a><a class="btn btn--ghost btn--lg" href="#channels">Other ways to reach Enzo</a></div>
+            <div class="hero-meta"><span><strong>24h</strong> · target reply</span><span aria-hidden="true">·</span><span><strong>1</strong> · producer reading — Enzo himself</span><span aria-hidden="true">·</span><span><strong>50+</strong> · beats made</span></div>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px;">
+              <button class="quick-btn wa" data-wa="Hi Enzo I want a beat">💬 WhatsApp Enzo</button>
+              <a class="quick-btn ig" href="#" data-social="instagram">📸 Instagram DM</a>
+              <a class="quick-btn yt" href="#" data-social="youtube">▶ YouTube</a>
+            </div>
+          </div>
+          <div class="hero-media reveal"><img src="assets/img/contact-hero.jpg" alt="ENZOLOURENZO studio in Bulawayo" /><div class="floating-tag ft-top"><span class="pill">Inbox</span>ENZO · BULAWAYO</div><div class="floating-tag ft-bottom">🎹 @enzolourenzo · DM open</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="channels">
+      <div class="container container--wide">
+        <div class="section-head"><div><span class="eyebrow"><span class="dot" aria-hidden="true"></span>Three channels</span><h2>Pick the right<br />door to come<br />through.</h2></div><p class="lede">Beats land with Enzo. Shows land with Enzo. Press and collabs land with Enzo too — he reads everything himself. Pick the door that fits your song.</p></div>
+        <div class="channel-grid">
+          <article class="channel-card reveal"><span class="label">01 / Beats & Studio</span><h3>For beats & songs.</h3><p>The right door for beat lease, custom beat, full song, mixing & mastering, songwriting. Aim for one paragraph: what vibe, what BPM, when you need it.</p><a class="channel-line" href="#intake" data-prefill="Beat Lease">🎹 Book a beat →</a><span class="mono" style="color: var(--fg-mute);">Lease $30 · Custom $80+ · Full Song $150 · 24h reply</span></article>
+          <article class="channel-card reveal" id="press"><span class="label label--lime">02 / Shows & Collabs</span><h3>For shows & features.</h3><p>Book ENZOLOURENZO live, book a feature, or pitch a collab. Send date, city, venue, budget. Enzo answers personally.</p><a class="channel-line" href="#intake" data-prefill="Book A Show">🎤 Book a show / feature →</a><span class="mono" style="color: var(--fg-mute);">Shows · Features · Collabs · Bulawayo / Harare / Vic Falls</span></article>
+          <article class="channel-card reveal" id="careers"><span class="label">03 / Press & Fans</span><h3>For press & fans.</h3><p>Interviews, press kit, radio, playlists, fan mail, shoutouts. Currently open for interviews, playlist placements and fan features.</p><a class="channel-line" href="#intake" data-prefill="Press / Interview / Playlist">📰 Press / Fan mail →</a><span class="mono" style="color: var(--fg-mute);">Press kit below · Reply in 2–5 days</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="intake">
+      <div class="container container--narrow">
+        <div class="section-head"><div><span class="eyebrow"><span class="dot" aria-hidden="true"></span>Booking intake</span><h2>Tell Enzo the<br />shape of the<br />song.</h2></div><p class="lede">Enzo promises to read every note himself and reply within 24 hours. No long form — a paragraph is enough. Fill the form, then pick WhatsApp or Email — it sends instantly.</p></div>
+
+        <div id="bookingBanner">🎹 You picked: <span id="bannerText"></span> — form pre-filled below 👇</div>
+
+        <form class="form-card" id="bookingForm">
+          <div class="form-row">
+            <div class="form-field"><label for="f-name">Your name *</label><input id="f-name" name="name" type="text" required placeholder="Your real name" /></div>
+            <div class="form-field"><label for="f-brand">Artist name / Stage name</label><input id="f-brand" name="artist" type="text" placeholder="e.g. Young Byo" /></div>
+          </div>
+          <div class="form-row">
+            <div class="form-field"><label for="f-email">Email *</label><input id="f-email" name="email" type="email" required placeholder="you @ email.com" /></div>
+            <div class="form-field"><label for="f-role">WhatsApp / Instagram</label><input id="f-role" name="contact" type="text" placeholder="+263... or @yourhandle" /></div>
+          </div>
+          <div class="form-row">
+            <div class="form-field"><label for="f-tier">What do you need? *</label>
+              <select id="f-tier" name="service">
+                <option value="Beat Lease">🎹 Beat Lease — $30</option>
+                <option value="Custom Beat">🎹 Custom Beat — $80+</option>
+                <option value="Custom Beat + Full Song" selected>🎹 + 🎤 Custom Beat + Full Song — $150</option>
+                <option value="Exclusive + Feature">⭐ Exclusive Beat + Feature — $250</option>
+                <option value="Mixing & Mastering">🎧 Mixing & Mastering — $40</option>
+                <option value="Songwriting">✍️ Songwriting / Hook — $50</option>
+                <option value="Studio Session">🎙️ Studio Session — $60 / 2hrs</option>
+                <option value="Book A Show">🎤 Book A Show</option>
+                <option value="Press / Interview / Playlist">📰 Press / Interview / Playlist</option>
+                <option value="Not sure">Not sure — please advise</option>
+              </select>
+            </div>
+            <div class="form-field"><label for="f-dates">When do you need it? / Show date</label><input id="f-dates" name="dates" type="text" placeholder="e.g. This Friday, or 12 Dec Bulawayo show" /></div>
+          </div>
+          <div class="form-row form-row--full"><div class="form-field"><label for="f-where">What vibe / genre?</label><input id="f-where" name="vibe" type="text" placeholder="Amapiano · Afrobeat · Trap · Hip Hop · Zim Dancehall — BPM? Mood?" /></div></div>
+          <div class="form-row form-row--full"><div class="form-field"><label for="f-brief">The song / show — one paragraph *</label><textarea id="f-brief" name="brief" required placeholder="What is the song about? What vibe? What do you want Enzo to make?"></textarea></div></div>
+          <div class="form-row form-row--full"><div class="form-field"><label for="f-refs">Reference link (optional) / Beat name</label><input id="f-refs" name="refs" type="text" placeholder="Beat name e.g. Midnight In Byo, or https://... your song" /></div></div>
+          <div class="form-row">
+            <div class="form-field"><label for="f-budget">Budget</label>
+              <select id="f-budget" name="budget"><option>$30 — Beat Lease</option><option>$80 — Custom Beat</option><option selected>$150 — Full Song</option><option>$250 — Exclusive + Feature</option><option>Show — DM for quote</option></select>
+            </div>
+            <div class="form-field"><label for="f-city">City</label><input id="f-city" name="city" type="text" placeholder="Bulawayo / Harare / Online" /></div>
+          </div>
+          <div class="form-row form-row--full"><div class="form-field"><label>How many? (from calculator)</label><input id="f-qty" name="qty" type="text" readonly placeholder="1 — auto-filled if you came from calculator" /></div></div>
+          <div class="form-actions" style="display:flex;flex-direction:column;gap:12px;">
+            <small>By submitting, you agree Enzo will reply to the email / WhatsApp above. No newsletter. No third-party sharing. Beats are 100% original.</small>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;">
+              <button type="button" id="sendWaBtn" class="btn btn--primary btn--lg" style="background:#25D366;">💬 Send on WhatsApp</button>
+              <button type="button" id="sendEmailBtn" class="btn btn--dark btn--lg">✉️ Send on Email</button>
+              <button type="button" id="copyBtn" class="btn btn--ghost btn--lg">📋 Copy Message</button>
+            </div>
+            <div id="formMsg" style="display:none;background:#D4FF3D;color:#000;padding:12px;border-radius:10px;font-weight:700;text-align:center;">✅ Message ready! WhatsApp / Email opened — just press Send. Enzo replies in 24h 🎹</div>
+          </div>
+        </form>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:20px;">
+          <button class="quick-btn wa" data-wa="Hi Enzo I want a beat">💬 Or WhatsApp Enzo Directly</button>
+          <a class="quick-btn ig" href="#" data-social="instagram">📸 Or DM on Instagram</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="snug tile-section">
+      <div class="container container--wide">
+        <div class="split">
+          <div class="split-text"><span class="eyebrow eyebrow--on-tile"><span class="dot" aria-hidden="true"></span>Bulawayo Studio</span><h2>Visit the<br />studio by booking.</h2><p>The studio is a working studio in Bulawayo — not a shop, no open hours. If you would like to visit / record, write to Enzo via the form above or DM <strong>@enzolourenzo</strong> with a working window and your song idea.</p>
+            <ul class="split-fact-list"><li><b>Bulawayo</b><span>Studio in Bulawayo, Zimbabwe · DM for exact location</span></li><li><b>Online</b><span>Beats, mixing & writing worldwide · Send vocals online</span></li><li><b>Studio hours</b><span>Mon–Sat · DM to book · Reply in 24h</span></li><li><b>Shows</b><span>Bulawayo · Harare · Vic Falls · DM date + city + venue</span></li></ul>
+            <a class="btn btn--ghost-on-tile btn--lg" href="#intake">Send a booking note
+              <svg class="arrow" width="16" height="10" viewBox="0 0 14 10" fill="none" aria-hidden="true"><path d="M1 5h12m0 0L9 1m4 4L9 9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" /></svg></a>
+          </div>
+          <div class="split-img"><img src="assets/img/contact-room.jpg" alt="ENZOLOURENZO Bulawayo studio" /><span class="ft-corner">Bulawayo studio · Prod. by Enzo</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container container--wide">
+        <div class="section-head"><div><span class="eyebrow"><span class="dot" aria-hidden="true"></span>Press kit</span><h2>Everything a<br />journalist needs<br />in one folder.</h2></div><p class="lede">High-res photos, bio, logo, and a 600-word story. Drop a note via the form above if you would like a press kit link, interview, or playlist placement.</p></div>
+        <div class="channel-grid">
+          <article class="channel-card reveal"><span class="label">Press pack · ZIP</span><h3>Artist assets.</h3><p>ENZOLOURENZO logo, artist photos, studio photos, one-liner and bio. Updated monthly. 18 MB.</p><button class="channel-line" id="pressPackBtn" style="background:none;border:none;cursor:pointer;font:inherit;text-align:left;padding:0;">Download press pack ↓</button><span class="mono" style="color: var(--fg-mute);">Last updated · 2026 · Bulawayo</span></article>
+          <article class="channel-card reveal"><span class="label">Bio · ENZOLOURENZO</span><h3>Artist bio.</h3><p>Short and long-form bio for ENZOLOURENZO — artist, producer, composer & beatmaker from Bulawayo, started music in high school.</p><a class="channel-line" href="studio.html">Read bio →</a><span class="mono" style="color: var(--fg-mute);">EN · Bulawayo story</span></article>
+          <article class="channel-card reveal"><span class="label">Music licensing</span><h3>Editorial / Radio use.</h3><p>Use of an ENZOLOURENZO song / beat in editorial, radio or playlist context. Free for one-time use with credit: Prod. by ENZOLOURENZO.</p><a class="channel-line" href="#intake" data-prefill="Press / Interview / Playlist">Request licensing →</a><span class="mono" style="color: var(--fg-mute);">Enzo · always-on</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing-cta">
+      <div class="container container--narrow">
+        <span class="label" style="color: rgba(10,10,12,0.6);">Final note · 2026 · Bulawayo</span>
+        <h2>Send a real note.<br />Enzo will send a<br />real one back.</h2>
+        <p class="lede">No form to filter people out. Just to read your song faster. If a form is the wrong shape for your song, DM directly — every channel above is a real inbox watched by Enzo himself.</p>
+        <div class="cta-row"><a class="btn btn--dark btn--lg" href="#intake">Open the booking form
+          <svg class="arrow" width="16" height="10" viewBox="0 0 14 10" fill="none" aria-hidden="true"><path d="M1 5h12m0 0L9 1m4 4L9 9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" /></svg></a><a class="btn btn--ghost btn--lg" href="services.html">Or see beats & prices</a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container container--wide">
+      <div class="footer-top">
+        <div class="footer-brand"><span class="brand"><span class="brand-mark" aria-hidden="true"></span> ENZOLOURENZO</span><p>Artist, producer, composer & beatmaker from Bulawayo, Zimbabwe. Started music in high school. Beats, songs, shows.</p><span class="label">Booking · Beats · Instagram / TikTok / YouTube @enzolourenzo</span></div>
+        <div><h4>Producer</h4><ul><li><a href="studio.html">About</a></li><li><a href="studio.html">Producer Story</a></li><li><a href="services.html">Services</a></li><li><a href="services.html#rates">Rates</a></li></ul></div>
+        <div><h4>Music</h4><ul><li><a href="work.html">All Music</a></li><li><a href="work.html#beats">Beats For Sale</a></li><li><a href="work.html#archive">Discography</a></li><li><a href="#" data-social="youtube">Videos</a></li></ul></div>
+        <div><h4>Connect</h4><ul><li><a href="contact.html">Book a Show / Studio</a></li><li><a href="#" data-social="spotify">Spotify</a></li><li><a href="#" data-social="youtube">YouTube</a></li><li><a href="#" data-social="instagram">Instagram</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><span>© 2026 ENZOLOURENZO · Bulawayo, Zimbabwe · Built by Virtue Creative · We make it happen.</span><div class="footer-meta-links"><a href="contact.html">Booking</a><a href="studio.html">About</a><a href="services.html#beats">Beats</a></div></div>
+    </div>
+  </footer>
+
+  <div class="now-playing">
+    <img id="npImg" src="assets/img/work-atrium.jpg" alt="Now playing" />
+    <div style="min-width:110px;"><div style="font-weight:700;font-size:14px;" id="npTitle">Midnight In Byo</div><div style="font-size:12px;opacity:.7;">Prod. by ENZOLOURENZO</div></div>
+    <div class="eq np-hide"><i></i><i></i><i></i><i></i></div>
+    <button class="np-btn" id="npBtn">▶</button>
+    <div class="np-bar np-hide" id="npBar"><div class="np-fill" id="npFill"></div></div>
+    <span class="np-hide" style="font-size:12px;" id="npTime">0:00 / 0:00</span>
+    <button id="npPlayBtn" data-play-track="Midnight In Byo" data-audio="assets/audio/midnight-in-byo.mp3" style="background:none;border:none;color:#D4FF3D;font-weight:700;cursor:pointer;">BUY BEAT →</button>
+  </div>
+  <div id="toast"></div>
+  <audio id="audioPlayer" preload="none"></audio>
+
+  <script src="assets/js/site.js" defer></script>
+  <script>
+  // ===== ENZOLOURENZO CONFIG - EDIT THESE ONLY =====
+  const ENZO={whatsapp:"2630000000000", email:"enzolourenzo@gmail.com", spotify:"https://open.spotify.com/", youtube:"https://youtube.com/@enzolourenzo", instagram:"https://instagram.com/enzolourenzo", tiktok:"https://tiktok.com/@enzolourenzo", beatstars:"https://beatstars.com/enzolourenzo", audiomack:"https://audiomack.com/enzolourenzo", presskit:"assets/press-kit.zip"};
+  const SOCIALS={spotify:ENZO.spotify,youtube:ENZO.youtube,instagram:ENZO.instagram,tiktok:ENZO.tiktok,beatstars:ENZO.beatstars,audiomack:ENZO.audiomack};
+  function toast(m){const t=document.getElementById('toast');t.textContent=m;t.classList.add('show');clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove('show'),3500);}
+  (function(){const toggle=document.querySelector('.nav-toggle'),drawer=document.getElementById('mobile-drawer'),close=document.querySelector('.drawer-close');if(!toggle||!drawer)return;toggle.addEventListener('click',()=>{drawer.setAttribute('aria-hidden','false');drawer.style.display='flex';});if(close)close.addEventListener('click',()=>{drawer.setAttribute('aria-hidden','true');drawer.style.display='';});drawer.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{drawer.setAttribute('aria-hidden','true');drawer.style.display='';}));})();
+  const els=document.querySelectorAll('.reveal');const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible')}),{threshold:.15});els.forEach(el=>obs.observe(el));
+  document.querySelectorAll('[data-social]').forEach(a=>{a.addEventListener('click',e=>{const url=SOCIALS[a.dataset.social];if(url)window.open(url,'_blank');if(a.getAttribute('href')==='#')e.preventDefault();});});
+  document.querySelectorAll('[data-wa]').forEach(b=>{b.addEventListener('click',()=>{window.open('https://wa.me/'+ENZO.whatsapp+'?text='+encodeURIComponent(b.dataset.wa),'_blank');});});
+  // ===== AUTO-FILL FROM BUY BUTTONS / CALCULATOR =====
+  const params=new URLSearchParams(location.search);
+  const pService=params.get('service'), pBeat=params.get('beat'), pQty=params.get('qty'), pTotal=params.get('total');
+  function setService(val){
+    const sel=document.getElementById('f-tier'); if(!val) return;
+    // match by contains
+    for(const o of sel.options){ if(o.value.toLowerCase().includes(val.toLowerCase().split(' ')[0]) || val.toLowerCase().includes(o.value.toLowerCase().split(' ')[0])){ sel.value=o.value; break; } }
+    // exact-ish fallback: if val contains "Lease" etc
+    if(val.toLowerCase().includes('lease')) sel.value='Beat Lease';
+    if(val.toLowerCase().includes('custom')&&val.toLowerCase().includes('full')) sel.value='Custom Beat + Full Song';
+    else if(val.toLowerCase().includes('custom')) sel.value='Custom Beat';
+    if(val.toLowerCase().includes('exclusive')) sel.value='Exclusive + Feature';
+    if(val.toLowerCase().includes('mixing')) sel.value='Mixing & Mastering';
+    if(val.toLowerCase().includes('songwriting')) sel.value='Songwriting';
+    if(val.toLowerCase().includes('studio')) sel.value='Studio Session';
+    if(val.toLowerCase().includes('show')) sel.value='Book A Show';
+    if(val.toLowerCase().includes('press')) sel.value='Press / Interview / Playlist';
+  }
+  if(pService||pBeat||pQty){
+    setService(pService);
+    if(pBeat) document.getElementById('f-refs').value=pBeat;
+    if(pQty) document.getElementById('f-qty').value='Qty: '+pQty+(pTotal?' · Total: $'+pTotal:'');
+    if(pService&&pBeat) document.getElementById('f-brief').value='I want: '+pService+' — Beat: '+pBeat+'. ';
+    else if(pService) document.getElementById('f-brief').value='I want: '+pService+'. ';
+    const banner=document.getElementById('bookingBanner');
+    banner.style.display='block';
+    document.getElementById('bannerText').textContent=(pService||'')+(pBeat?' — '+pBeat:'')+(pTotal?' — $'+pTotal:'');
+    setTimeout(()=>document.getElementById('intake').scrollIntoView({behavior:'smooth'}),600);
+  }
+  // Channel prefill
+  document.querySelectorAll('[data-prefill]').forEach(a=>{a.addEventListener('click',()=>{setService(a.dataset.prefill);document.getElementById('f-brief').value='I want: '+a.dataset.prefill+'. ';toast('Form pre-filled: '+a.dataset.prefill);});});
+  // ===== FORM SEND =====
+  function buildMessage(){
+    const v=id=>document.getElementById(id).value.trim();
+    return 'Hi Enzo! 🎹 NEW BOOKING from website\n\nName: '+v('f-name')+'\nArtist: '+v('f-brand')+'\nEmail: '+v('f-email')+'\nWhatsApp/IG: '+v('f-role')+'\nService: '+v('f-tier')+'\nBeat / Ref: '+v('f-refs')+'\nWhen: '+v('f-dates')+'\nVibe: '+v('f-where')+'\nBudget: '+v('f-budget')+'\nCity: '+v('f-city')+'\nQty/Total: '+v('f-qty')+'\n\nMessage:\n'+v('f-brief');
+  }
+  function validate(){
+    if(!document.getElementById('f-name').value.trim()){toast('Please enter your name');document.getElementById('f-name').focus();return false;}
+    if(!document.getElementById('f-email').value.trim()){toast('Please enter your email');document.getElementById('f-email').focus();return false;}
+    if(!document.getElementById('f-brief').value.trim()){toast('Please tell Enzo about your song');document.getElementById('f-brief').focus();return false;}
+    return true;
+  }
+  function showSuccess(){document.getElementById('formMsg').style.display='block';toast('✅ Opening WhatsApp / Email — just press Send! Enzo replies in 24h');}
+  document.getElementById('sendWaBtn').addEventListener('click',()=>{if(!validate())return;window.open('https://wa.me/'+ENZO.whatsapp+'?text='+encodeURIComponent(buildMessage()),'_blank');showSuccess();});
+  document.getElementById('sendEmailBtn').addEventListener('click',()=>{if(!validate())return;const subject='New Booking: '+document.getElementById('f-tier').value+' — '+document.getElementById('f-name').value;window.location.href='mailto:'+ENZO.email+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(buildMessage());showSuccess();});
+  document.getElementById('copyBtn').addEventListener('click',async()=>{if(!validate())return;try{await navigator.clipboard.writeText(buildMessage());toast('📋 Copied! Paste it in WhatsApp / IG DM');}catch(e){toast('Select the text and copy manually');}});
+  // Press kit
+  document.getElementById('pressPackBtn').addEventListener('click',()=>{toast('📦 Press kit: add file to assets/press-kit.zip, or DM @enzolourenzo');window.open(ENZO.presskit,'_blank');});
+  // ===== AUDIO =====
+  const audio=document.getElementById('audioPlayer'),npBtn=document.getElementById('npBtn'),npTitle=document.getElementById('npTitle'),npFill=document.getElementById('npFill'),npTime=document.getElementById('npTime'),npBar=document.getElementById('npBar');
+  let currentTrack=null,currentBtn=null;
+  function fmt(s){if(!isFinite(s))return '0:00';const m=Math.floor(s/60),sec=Math.floor(s%60);return m+':'+String(sec).padStart(2,'0');}
+  function setPlaying(btn,track,src){
+    if(currentTrack===track && !audio.paused){audio.pause();return;}
+    if(currentTrack===track && audio.paused){audio.play();return;}
+    currentTrack=track;currentBtn=btn;npTitle.textContent=track;
+    document.querySelectorAll('[data-play-track]').forEach(b=>{b.textContent='▶';b.classList.remove('playing');});
+    if(btn){btn.textContent='⏸';btn.classList.add('playing');}
+    npBtn.textContent='⏸';audio.src=src;
+    audio.play().catch(()=>{toast('🎹 Preview not uploaded yet — DM @enzolourenzo');npBtn.textContent='▶';});
+  }
+  document.querySelectorAll('[data-play-track]').forEach(btn=>{btn.addEventListener('click',e=>{e.preventDefault();setPlaying(btn,btn.dataset.playTrack,btn.dataset.audio);});});
+  document.getElementById('npPlayBtn').addEventListener('click',()=>{window.location.href='services.html#beats';});
+  npBtn.addEventListener('click',()=>{if(!audio.src){setPlaying(npBtn,'Midnight In Byo','assets/audio/midnight-in-byo.mp3');return;}if(audio.paused){audio.play();npBtn.textContent='⏸';}else{audio.pause();npBtn.textContent='▶';}});
+  audio.addEventListener('timeupdate',()=>{if(audio.duration){npFill.style.width=(audio.currentTime/audio.duration*100)+'%';npTime.textContent=fmt(audio.currentTime)+' / '+fmt(audio.duration);}});
+  audio.addEventListener('ended',()=>{npBtn.textContent='▶';npFill.style.width='0%';currentTrack=null;});
+  audio.addEventListener('pause',()=>{npBtn.textContent='▶';});audio.addEventListener('play',()=>{npBtn.textContent='⏸';});
+  npBar?.addEventListener('click',e=>{if(!audio.duration)return;const r=npBar.getBoundingClientRect();audio.currentTime=((e.clientX-r.left)/r.width)*audio.duration;});
+  document.querySelectorAll('a[href^="#"]').forEach(a=>{a.addEventListener('click',e=>{const id=a.getAttribute('href');if(id.length>1){const el=document.querySelector(id);if(el){e.preventDefault();el.scrollIntoView({behavior:'smooth'});}}});});
+  </script>
+</body>
+</html>
